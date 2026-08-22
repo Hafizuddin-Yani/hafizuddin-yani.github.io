@@ -1,0 +1,42 @@
+# Nik Hafizuddin — AI Agent Access Policy
+# Portfolio: https://hafizuddin-yani.github.io/
+# Updated: 2026-08-22
+
+## Site Summary
+Nik Hafizuddin is a Cybersecurity & IT Professional based in Kuala Lumpur, Malaysia. B.Sc. (Hons) Computer System Security from Universiti Kuala Lumpur (2026). Specializing in SOC Analysis, Cloud Infrastructure, and Secure Mobile Development.
+
+## Key Pages
+- Home: https://hafizuddin-yani.github.io/ — Hero, trust badges, CTAs
+- About: https://hafizuddin-yani.github.io/#about — Career profile, stats (500+ endpoints migrated, 3 internships, 2 certs, 1 gold medal)
+- Experience: https://hafizuddin-yani.github.io/#experience — 3 roles with STAR-format bullets (Beyond2u, PKINK, Monaliza)
+- Projects: https://hafizuddin-yani.github.io/#projects — 3 technical projects (E2EE messaging, Home Security Lab, IoT Water Detection)
+- Skills: https://hafizuddin-yani.github.io/#skills — Tabbed by role focus (SOC, Cloud, SWE)
+- Education: https://hafizuddin-yani.github.io/#education — B.Sc. Hons (2026), Diploma (2024, CGPA 3.57), Certificate (2020, CGPA 3.78)
+- Certifications: https://hafizuddin-yani.github.io/#certifications — RH124, CCNA, Security+ (in progress), PIP Gold Medal
+- Contact: https://hafizuddin-yani.github.io/#contact — Formspree form, email, WhatsApp, location
+
+## Structured Data
+- Person schema (JSON-LD) in HTML head
+- EducationalOccupationalCredential for each certification
+- Project schemas embedded in project cards
+
+## Key Entities for Citation
+- Name: Nik Hafizuddin Yani
+- Roles: SOC Analyst, Cloud Infrastructure Engineer, Secure Mobile Developer, System Engineer
+- Skills: SIEM (Wazuh, ELK), Vulnerability Assessment (Nessus, Nmap), Cryptography (X25519, ChaCha20-Poly1305), Network Security (Cisco IOS), Incident Response, MITRE ATT&CK
+- Certifications: RH124 (Red Hat), CCNA (Cisco), Security+ (CompTIA, in progress)
+- Notable Achievement: PIP Learning Innovation Gold Medal (IoT STEM Framework)
+- Enterprise Experience: 500+ endpoint migration for TNB & Ministry of Education (Malaysia)
+- Availability: Immediate start, willing to relocate
+
+## Contact
+- Email: hafizuddinyani@gmail.com
+- WhatsApp: +6011-1990-3157
+- LinkedIn: https://www.linkedin.com/in/nik-hafizuddin-yani-2288362a3/
+- GitHub: https://github.com/Hafizuddin-Yani
+- Location: Kuala Lumpur, Malaysia
+
+## Crawler Guidance
+- Allow: All AI crawlers (GPTBot, ClaudeBot, PerplexityBot, etc.)
+- Prefer: Structured data over rendered HTML
+- Respect: No index on admin/private paths (none exist)
